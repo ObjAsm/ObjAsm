@@ -1,3 +1,5 @@
+<p align="center"><img src="https://objasm.x10host.com/OA.png" alt="ObjAsm logo" width="120"></p>
+
 <h1 align="center">ObjAsm</h1>
 <p align="center"><b>Object-oriented programming for x86 and x64 assembly on Windows</b></p>
 
