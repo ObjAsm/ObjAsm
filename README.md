@@ -1,4 +1,4 @@
-<a href="https://objasm.x10host.com/"><img src="banner.png" alt="ObjAsm C.3 - object-oriented programming for x86 and x64 assembly" width="100%"></a>
+<a href="https://objasm.x10host.com/"><img src="https://objasm.x10host.com/og-image.png" alt="ObjAsm C.3 - object-oriented programming for x86 and x64 assembly" width="100%"></a>
 
 **ObjAsm** is a macro-based, single-inheritance OOP framework for MASM-syntax assembly. It brings objects, inheritance and methods to x86 and x64 assembly code while keeping full control over performance and hardware, and it comes with a tested object library you can reuse in your own applications.
 
